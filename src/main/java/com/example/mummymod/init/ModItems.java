@@ -1,0 +1,42 @@
+package com.example.mummymod.init;
+
+import com.example.mummymod.MummyMod;
+import com.example.mummymod.item.DesertAmuletItem;
+import com.example.mummymod.item.MummyBandageItem;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Rarity;
+import net.minecraftforge.common.ForgeSpawnEggItem;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+
+public class ModItems {
+    public static final DeferredRegister<Item> ITEMS =
+            DeferredRegister.create(ForgeRegistries.ITEMS, MummyMod.MOD_ID);
+    public static final DeferredRegister<CreativeModeTab> TABS =
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MummyMod.MOD_ID);
+
+    public static final RegistryObject<Item> MUMMY_BANDAGE = ITEMS.register("mummy_bandage",
+            () -> new MummyBandageItem(new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<Item> DESERT_AMULET = ITEMS.register("desert_amulet",
+            () -> new DesertAmuletItem(new Item.Properties().durability(64).rarity(Rarity.UNCOMMON)));
+
+    public static final RegistryObject<Item> MUMMY_SPAWN_EGG = ITEMS.register("mummy_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.MUMMY, 0xD9C79A, 0x6B4F2A, new Item.Properties()));
+
+    public static final RegistryObject<CreativeModeTab> MUMMY_TAB = TABS.register("mummy_tab",
+            () -> CreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup.mummymod"))
+                    .icon(() -> new ItemStack(DESERT_AMULET.get()))
+                    .displayItems((params, output) -> {
+                        output.accept(MUMMY_SPAWN_EGG.get());
+                        output.accept(MUMMY_BANDAGE.get());
+                        output.accept(DESERT_AMULET.get());
+                    })
+                    .build());
+}

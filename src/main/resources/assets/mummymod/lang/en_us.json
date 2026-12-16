@@ -1,0 +1,8 @@
+{
+  "entity.mummymod.mummy": "Mummy",
+  "entity.mummymod.sand_ball": "Sand Ball",
+  "item.mummymod.mummy_bandage": "Mummy Bandage",
+  "item.mummymod.desert_amulet": "Desert Amulet",
+  "item.mummymod.mummy_spawn_egg": "Mummy Spawn Egg",
+  "itemGroup.mummymod": "Mummy Mod"
+}

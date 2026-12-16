@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="mummymod"
+version="1.0.0"
+displayName="Mummy Mod"
+description='''
+Adiciona a Múmia do Deserto, que joga areia e deixa você no escuro, além de bandagens e o Amuleto do Deserto.
+'''
+
+[[dependencies.mummymod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mummymod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
