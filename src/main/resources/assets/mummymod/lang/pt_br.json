@@ -4,5 +4,8 @@
   "item.mummymod.mummy_bandage": "Bandagem de Múmia",
   "item.mummymod.desert_amulet": "Amuleto do Deserto",
   "item.mummymod.mummy_spawn_egg": "Ovo de Geração de Múmia",
-  "itemGroup.mummymod": "Mummy Mod"
+  "itemGroup.mummymod": "Mummy Mod",
+  "tooltip.mummymod.desert_amulet.throw": "Clique direito: arremessa areia que deixa o alvo no escuro",
+  "tooltip.mummymod.desert_amulet.summon": "Agachado + clique direito: invoca 4 múmias guardiãs (2 min)",
+  "message.mummymod.guardians_active": "Suas múmias guardiãs ainda estão ativas!"
 }

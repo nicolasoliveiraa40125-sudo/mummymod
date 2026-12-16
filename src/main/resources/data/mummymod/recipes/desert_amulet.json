@@ -1,11 +1,11 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
-  "pattern": ["BSB", "SGS", "BSB"],
+  "pattern": ["BGB", "GDG", "BGB"],
   "key": {
     "B": { "item": "mummymod:mummy_bandage" },
-    "S": { "item": "minecraft:sand" },
-    "G": { "item": "minecraft:gold_ingot" }
+    "G": { "item": "minecraft:gold_ingot" },
+    "D": { "item": "minecraft:diamond" }
   },
   "result": { "item": "mummymod:desert_amulet" }
 }

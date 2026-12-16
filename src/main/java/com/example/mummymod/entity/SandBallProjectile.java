@@ -46,6 +46,22 @@ public class SandBallProjectile extends ThrowableItemProjectile {
         }
     }
 
+    /** A areia atravessa múmias e nunca acerta o dono das guardiãs. */
+    @Override
+    protected boolean canHitEntity(Entity target) {
+        if (!super.canHitEntity(target)) {
+            return false;
+        }
+        if (target instanceof MummyEntity) {
+            return false;
+        }
+        Entity owner = this.getOwner();
+        if (owner instanceof MummyEntity mummy && target.equals(mummy.getOwner())) {
+            return false;
+        }
+        return true;
+    }
+
     @Override
     protected void onHitEntity(EntityHitResult result) {
         super.onHitEntity(result);

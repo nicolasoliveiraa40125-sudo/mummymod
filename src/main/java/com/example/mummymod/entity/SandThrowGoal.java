@@ -38,7 +38,13 @@ public class SandThrowGoal extends Goal {
     @Override
     public void start() {
         this.windup = 15;
+        this.mummy.setCasting(true);
         this.mummy.playSound(SoundEvents.SAND_BREAK, 1.0F, 0.7F);
+    }
+
+    @Override
+    public void stop() {
+        this.mummy.setCasting(false);
     }
 
     @Override

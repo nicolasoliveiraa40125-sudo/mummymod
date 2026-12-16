@@ -11,6 +11,8 @@ import net.minecraft.resources.ResourceLocation;
 public class MummyRenderer extends HumanoidMobRenderer<MummyEntity, MummyModel> {
     private static final ResourceLocation TEXTURE =
             new ResourceLocation(MummyMod.MOD_ID, "textures/entity/mummy.png");
+    private static final ResourceLocation GUARDIAN_TEXTURE =
+            new ResourceLocation(MummyMod.MOD_ID, "textures/entity/mummy_guardian.png");
 
     public MummyRenderer(EntityRendererProvider.Context context) {
         super(context, new MummyModel(context.bakeLayer(ModelLayers.ZOMBIE)), 0.5F);
@@ -18,7 +20,7 @@ public class MummyRenderer extends HumanoidMobRenderer<MummyEntity, MummyModel> 
 
     @Override
     public ResourceLocation getTextureLocation(MummyEntity entity) {
-        return TEXTURE;
+        return entity.isGuardian() ? GUARDIAN_TEXTURE : TEXTURE;
     }
 
     /** Um pouco maior que o zumbi (10%). */
