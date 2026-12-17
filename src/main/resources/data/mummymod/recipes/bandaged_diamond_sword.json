@@ -1,5 +1,6 @@
 {
-  "type": "minecraft:smithing",
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "mummymod:mummy_bandage" },
   "base": { "item": "minecraft:diamond_sword" },
   "addition": { "item": "mummymod:mummy_bandage" },
   "result": { "item": "mummymod:bandaged_diamond_sword" }
