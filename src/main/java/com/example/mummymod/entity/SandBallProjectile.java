@@ -69,7 +69,7 @@ public class SandBallProjectile extends ThrowableItemProjectile {
         if (target instanceof MummyEntity) {
             return;
         }
-        target.hurt(this.damageSources().thrown(this, this.getOwner()), 2.0F);
+        target.hurt(this.damageSources().thrown(this, this.getOwner()), 4.0F);
         if (target instanceof LivingEntity living) {
             living.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 200, 0), this.getOwner());
             if (!(living instanceof Player)) {

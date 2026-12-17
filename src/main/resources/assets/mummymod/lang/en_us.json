@@ -7,5 +7,7 @@
   "itemGroup.mummymod": "Mummy Mod",
   "tooltip.mummymod.desert_amulet.throw": "Right click: throws sand that blinds the target in darkness",
   "tooltip.mummymod.desert_amulet.summon": "Sneak + right click: summons 4 guardian mummies (2 min)",
-  "message.mummymod.guardians_active": "Your guardian mummies are still active!"
+  "message.mummymod.guardians_active": "Your guardian mummies are still active!",
+  "item.mummymod.bandaged_diamond_sword": "Bandaged Diamond Sword",
+  "tooltip.mummymod.bandaged_sword": "Inflicts Slowness and Blindness on hit"
 }

@@ -7,5 +7,7 @@
   "itemGroup.mummymod": "Mummy Mod",
   "tooltip.mummymod.desert_amulet.throw": "Clique direito: arremessa areia que deixa o alvo no escuro",
   "tooltip.mummymod.desert_amulet.summon": "Agachado + clique direito: invoca 4 múmias guardiãs (2 min)",
-  "message.mummymod.guardians_active": "Suas múmias guardiãs ainda estão ativas!"
+  "message.mummymod.guardians_active": "Suas múmias guardiãs ainda estão ativas!",
+  "item.mummymod.bandaged_diamond_sword": "Espada de Diamante Enfaixada",
+  "tooltip.mummymod.bandaged_sword": "Aplica Lentidão e Cegueira ao acertar"
 }

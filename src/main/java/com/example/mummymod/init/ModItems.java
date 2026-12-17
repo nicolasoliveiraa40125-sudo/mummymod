@@ -1,6 +1,7 @@
 package com.example.mummymod.init;
 
 import com.example.mummymod.MummyMod;
+import com.example.mummymod.item.BandagedSwordItem;
 import com.example.mummymod.item.DesertAmuletItem;
 import com.example.mummymod.item.MummyBandageItem;
 import net.minecraft.core.registries.Registries;
@@ -26,6 +27,9 @@ public class ModItems {
     public static final RegistryObject<Item> DESERT_AMULET = ITEMS.register("desert_amulet",
             () -> new DesertAmuletItem(new Item.Properties().durability(64).rarity(Rarity.UNCOMMON)));
 
+    public static final RegistryObject<Item> BANDAGED_DIAMOND_SWORD = ITEMS.register("bandaged_diamond_sword",
+            () -> new BandagedSwordItem(new Item.Properties().rarity(Rarity.UNCOMMON)));
+
     public static final RegistryObject<Item> MUMMY_SPAWN_EGG = ITEMS.register("mummy_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.MUMMY, 0xD9C79A, 0x6B4F2A, new Item.Properties()));
 
@@ -37,6 +41,7 @@ public class ModItems {
                         output.accept(MUMMY_SPAWN_EGG.get());
                         output.accept(MUMMY_BANDAGE.get());
                         output.accept(DESERT_AMULET.get());
+                        output.accept(BANDAGED_DIAMOND_SWORD.get());
                     })
                     .build());
 }

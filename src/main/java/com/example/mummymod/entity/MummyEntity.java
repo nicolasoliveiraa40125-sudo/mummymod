@@ -38,7 +38,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 
 /**
- * Múmia do deserto: 22 de vida, joga areia (Darkness), vulnerável a fogo e com fúria.
+ * Múmia do deserto: 30 de vida, joga areia (Darkness), vulnerável a fogo e com fúria.
  * Quando invocada pelo Amuleto do Deserto vira uma "múmia guardiã": protege o dono,
  * não ataca ele e some depois de 2 minutos.
  */
@@ -61,7 +61,7 @@ public class MummyEntity extends Monster {
 
     public static AttributeSupplier.Builder createAttributes() {
         return Monster.createMonsterAttributes()
-                .add(Attributes.MAX_HEALTH, 22.0D)
+                .add(Attributes.MAX_HEALTH, 30.0D)
                 .add(Attributes.MOVEMENT_SPEED, 0.21D)
                 .add(Attributes.ATTACK_DAMAGE, 4.0D)
                 .add(Attributes.FOLLOW_RANGE, 24.0D)

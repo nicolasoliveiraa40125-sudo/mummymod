@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "mummymod:item/bandaged_diamond_sword"
+  }
+}
