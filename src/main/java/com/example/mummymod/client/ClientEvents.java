@@ -12,8 +12,14 @@ import net.minecraftforge.fml.common.Mod;
 public class ClientEvents {
 
     @SubscribeEvent
+    public static void registerLayers(EntityRenderersEvent.RegisterLayerDefinitions event) {
+        event.registerLayerDefinition(ThornCrawlerModel.LAYER_LOCATION, ThornCrawlerModel::createBodyLayer);
+    }
+
+    @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.MUMMY.get(), MummyRenderer::new);
         event.registerEntityRenderer(ModEntities.SAND_BALL.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(ModEntities.THORN_CRAWLER.get(), ThornCrawlerRenderer::new);
     }
 }

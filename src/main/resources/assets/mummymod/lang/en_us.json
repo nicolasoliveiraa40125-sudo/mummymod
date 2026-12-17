@@ -9,5 +9,8 @@
   "tooltip.mummymod.desert_amulet.summon": "Sneak + right click: summons 4 guardian mummies (2 min)",
   "message.mummymod.guardians_active": "Your guardian mummies are still active!",
   "item.mummymod.bandaged_diamond_sword": "Bandaged Diamond Sword",
-  "tooltip.mummymod.bandaged_sword": "Inflicts Slowness and Blindness on hit"
+  "tooltip.mummymod.bandaged_sword": "Inflicts Slowness and Blindness on hit",
+  "entity.mummymod.thorn_crawler": "Thorn Crawler",
+  "item.mummymod.cave_thorn": "Cave Thorn",
+  "item.mummymod.thorn_crawler_spawn_egg": "Thorn Crawler Spawn Egg"
 }

@@ -9,5 +9,8 @@
   "tooltip.mummymod.desert_amulet.summon": "Agachado + clique direito: invoca 4 múmias guardiãs (2 min)",
   "message.mummymod.guardians_active": "Suas múmias guardiãs ainda estão ativas!",
   "item.mummymod.bandaged_diamond_sword": "Espada de Diamante Enfaixada",
-  "tooltip.mummymod.bandaged_sword": "Aplica Lentidão e Cegueira ao acertar"
+  "tooltip.mummymod.bandaged_sword": "Aplica Lentidão e Cegueira ao acertar",
+  "entity.mummymod.thorn_crawler": "Rastejador de Espinhos",
+  "item.mummymod.cave_thorn": "Espinho das Cavernas",
+  "item.mummymod.thorn_crawler_spawn_egg": "Ovo de Geração de Rastejador de Espinhos"
 }

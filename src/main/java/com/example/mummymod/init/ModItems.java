@@ -33,6 +33,12 @@ public class ModItems {
     public static final RegistryObject<Item> MUMMY_SPAWN_EGG = ITEMS.register("mummy_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.MUMMY, 0xD9C79A, 0x6B4F2A, new Item.Properties()));
 
+    public static final RegistryObject<Item> CAVE_THORN = ITEMS.register("cave_thorn",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> THORN_CRAWLER_SPAWN_EGG = ITEMS.register("thorn_crawler_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.THORN_CRAWLER, 0x4B433D, 0xE6DEC8, new Item.Properties()));
+
     public static final RegistryObject<CreativeModeTab> MUMMY_TAB = TABS.register("mummy_tab",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.mummymod"))
@@ -42,6 +48,8 @@ public class ModItems {
                         output.accept(MUMMY_BANDAGE.get());
                         output.accept(DESERT_AMULET.get());
                         output.accept(BANDAGED_DIAMOND_SWORD.get());
+                        output.accept(THORN_CRAWLER_SPAWN_EGG.get());
+                        output.accept(CAVE_THORN.get());
                     })
                     .build());
 }
