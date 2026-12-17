@@ -10,7 +10,13 @@
   "message.mummymod.guardians_active": "Suas múmias guardiãs ainda estão ativas!",
   "item.mummymod.bandaged_diamond_sword": "Espada de Diamante Enfaixada",
   "tooltip.mummymod.bandaged_sword": "Aplica Lentidão e Cegueira ao acertar",
-  "entity.mummymod.thorn_crawler": "Rastejador de Espinhos",
+  "entity.mummymod.thorn_crawler": "Colosso de Espinhos",
   "item.mummymod.cave_thorn": "Espinho das Cavernas",
-  "item.mummymod.thorn_crawler_spawn_egg": "Ovo de Geração de Rastejador de Espinhos"
+  "item.mummymod.thorn_crawler_spawn_egg": "Ovo de Geração de Colosso de Espinhos",
+  "item.mummymod.thorn_helmet": "Capacete Espinhoso",
+  "item.mummymod.thorn_chestplate": "Peitoral Espinhoso",
+  "item.mummymod.thorn_leggings": "Calças Espinhosas",
+  "item.mummymod.thorn_boots": "Botas Espinhosas",
+  "tooltip.mummymod.thorn_armor": "Devolve 1 de dano por peça a quem te ataca de perto",
+  "tooltip.mummymod.thorn_armor_set": "Conjunto completo: o atacante também é envenenado"
 }

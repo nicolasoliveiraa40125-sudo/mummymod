@@ -23,7 +23,7 @@ public class ModEntities {
 
     public static final RegistryObject<EntityType<ThornCrawlerEntity>> THORN_CRAWLER = ENTITIES.register("thorn_crawler",
             () -> EntityType.Builder.of(ThornCrawlerEntity::new, MobCategory.MONSTER)
-                    .sized(1.2F, 1.4F)
+                    .sized(1.1F, 2.5F)
                     .clientTrackingRange(8)
                     .build(new ResourceLocation(MummyMod.MOD_ID, "thorn_crawler").toString()));
 

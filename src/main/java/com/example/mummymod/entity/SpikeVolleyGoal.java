@@ -39,7 +39,7 @@ public class SpikeVolleyGoal extends Goal {
     public void start() {
         this.windup = 14;
         this.crawler.setFiring(true);
-        this.crawler.playSound(SoundEvents.SPIDER_AMBIENT, 1.0F, 0.5F);
+        this.crawler.playSound(SoundEvents.WARDEN_AMBIENT, 1.5F, 0.6F);
     }
 
     @Override
@@ -80,7 +80,7 @@ public class SpikeVolleyGoal extends Goal {
             spike.shoot(rx, dy, rz, 1.6F, 1.0F);
             this.crawler.level().addFreshEntity(spike);
         }
-        this.crawler.playSound(SoundEvents.SKELETON_SHOOT, 1.0F, 0.6F);
+        this.crawler.playSound(SoundEvents.WARDEN_ATTACK_IMPACT, 1.2F, 0.8F);
         this.crawler.volleyCooldown = 80 + this.crawler.getRandom().nextInt(40);
     }
 }

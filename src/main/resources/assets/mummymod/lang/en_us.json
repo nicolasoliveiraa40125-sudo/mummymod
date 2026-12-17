@@ -10,7 +10,13 @@
   "message.mummymod.guardians_active": "Your guardian mummies are still active!",
   "item.mummymod.bandaged_diamond_sword": "Bandaged Diamond Sword",
   "tooltip.mummymod.bandaged_sword": "Inflicts Slowness and Blindness on hit",
-  "entity.mummymod.thorn_crawler": "Thorn Crawler",
+  "entity.mummymod.thorn_crawler": "Thorn Colossus",
   "item.mummymod.cave_thorn": "Cave Thorn",
-  "item.mummymod.thorn_crawler_spawn_egg": "Thorn Crawler Spawn Egg"
+  "item.mummymod.thorn_crawler_spawn_egg": "Thorn Colossus Spawn Egg",
+  "item.mummymod.thorn_helmet": "Thorny Helmet",
+  "item.mummymod.thorn_chestplate": "Thorny Chestplate",
+  "item.mummymod.thorn_leggings": "Thorny Leggings",
+  "item.mummymod.thorn_boots": "Thorny Boots",
+  "tooltip.mummymod.thorn_armor": "Reflects 1 damage per piece to melee attackers",
+  "tooltip.mummymod.thorn_armor_set": "Full set: attackers are also poisoned"
 }

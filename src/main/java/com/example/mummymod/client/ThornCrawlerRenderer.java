@@ -12,7 +12,8 @@ public class ThornCrawlerRenderer extends MobRenderer<ThornCrawlerEntity, ThornC
             new ResourceLocation(MummyMod.MOD_ID, "textures/entity/thorn_crawler.png");
 
     public ThornCrawlerRenderer(EntityRendererProvider.Context context) {
-        super(context, new ThornCrawlerModel(context.bakeLayer(ThornCrawlerModel.LAYER_LOCATION)), 0.9F);
+        super(context, new ThornCrawlerModel(context.bakeLayer(ThornCrawlerModel.LAYER_LOCATION)), 1.0F);
+        this.addLayer(new ThornGlowLayer(this));
     }
 
     @Override
@@ -22,6 +23,6 @@ public class ThornCrawlerRenderer extends MobRenderer<ThornCrawlerEntity, ThornC
 
     @Override
     protected void scale(ThornCrawlerEntity entity, PoseStack poseStack, float partialTick) {
-        poseStack.scale(1.4F, 1.4F, 1.4F);
+        poseStack.scale(1.1F, 1.1F, 1.1F);
     }
 }

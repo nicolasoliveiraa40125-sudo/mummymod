@@ -3,9 +3,12 @@ package com.example.mummymod.init;
 import com.example.mummymod.MummyMod;
 import com.example.mummymod.item.BandagedSwordItem;
 import com.example.mummymod.item.DesertAmuletItem;
+import com.example.mummymod.item.ModArmorMaterials;
+import com.example.mummymod.item.ThornArmorItem;
 import com.example.mummymod.item.MummyBandageItem;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -37,7 +40,16 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> THORN_CRAWLER_SPAWN_EGG = ITEMS.register("thorn_crawler_spawn_egg",
-            () -> new ForgeSpawnEggItem(ModEntities.THORN_CRAWLER, 0x4B433D, 0xE6DEC8, new Item.Properties()));
+            () -> new ForgeSpawnEggItem(ModEntities.THORN_CRAWLER, 0x3A3836, 0xE6A040, new Item.Properties()));
+
+    public static final RegistryObject<Item> THORN_HELMET = ITEMS.register("thorn_helmet",
+            () -> new ThornArmorItem(ModArmorMaterials.THORN, ArmorItem.Type.HELMET, new Item.Properties()));
+    public static final RegistryObject<Item> THORN_CHESTPLATE = ITEMS.register("thorn_chestplate",
+            () -> new ThornArmorItem(ModArmorMaterials.THORN, ArmorItem.Type.CHESTPLATE, new Item.Properties()));
+    public static final RegistryObject<Item> THORN_LEGGINGS = ITEMS.register("thorn_leggings",
+            () -> new ThornArmorItem(ModArmorMaterials.THORN, ArmorItem.Type.LEGGINGS, new Item.Properties()));
+    public static final RegistryObject<Item> THORN_BOOTS = ITEMS.register("thorn_boots",
+            () -> new ThornArmorItem(ModArmorMaterials.THORN, ArmorItem.Type.BOOTS, new Item.Properties()));
 
     public static final RegistryObject<CreativeModeTab> MUMMY_TAB = TABS.register("mummy_tab",
             () -> CreativeModeTab.builder()
@@ -50,6 +62,10 @@ public class ModItems {
                         output.accept(BANDAGED_DIAMOND_SWORD.get());
                         output.accept(THORN_CRAWLER_SPAWN_EGG.get());
                         output.accept(CAVE_THORN.get());
+                        output.accept(THORN_HELMET.get());
+                        output.accept(THORN_CHESTPLATE.get());
+                        output.accept(THORN_LEGGINGS.get());
+                        output.accept(THORN_BOOTS.get());
                     })
                     .build());
 }
